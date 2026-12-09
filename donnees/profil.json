@@ -1,0 +1,61 @@
+{
+  "utilisateur": "MarcFoucher7",
+  "site": "https://marcfoucher7.github.io",
+  "linkedin": "",
+  "email": "",
+  "nom": ["MARC", "FOUCHER"],
+  "metier": "Développeur fullstack · web & 3D",
+  "situation": "BUT Informatique, 3e année · IUT de Laval",
+  "tuiles": [
+    {
+      "etiquette": "SÉRIE EN COURS",
+      "valeur": "{serie}",
+      "texte": ["jours de code d'affilée,", "record : {record} jours"],
+      "lien": "https://github.com/MarcFoucher7"
+    },
+    {
+      "etiquette": "CONTRIBUTIONS",
+      "valeur": "{total}",
+      "texte": ["sur les 12 derniers mois,", "actualisé chaque jour"],
+      "lien": "https://github.com/MarcFoucher7"
+    },
+    {
+      "etiquette": "STAGE",
+      "valeur": "MARS 27",
+      "texte": ["en recherche de stage,", "3 mois à Rennes"],
+      "lien": "https://marcfoucher7.github.io"
+    }
+  ],
+  "projets": [
+    {
+      "titre": "EBIOS RM Online",
+      "annee": "2026",
+      "etiquette": "STAGE ALL4TEC",
+      "resume": "Le serious game de cybersécurité EBIOS Risk Manager, adapté en multijoueur web.",
+      "stack": ["React", "TypeScript", "Colyseus", "Node.js"],
+      "lien": "https://marcfoucher7.github.io"
+    },
+    {
+      "titre": "Portfolio 3D",
+      "annee": "2026",
+      "etiquette": "VOIR LE SITE",
+      "resume": "Mon portfolio repensé en expérience 3D interactive, animée au scroll.",
+      "stack": ["React", "Three.js", "GSAP", "Vite"],
+      "lien": "https://marcfoucher7.github.io"
+    },
+    {
+      "titre": "Ynrio",
+      "annee": "2026",
+      "etiquette": "PROJET PERSO",
+      "resume": "Un assistant IA propriétaire, conçu et développé de bout en bout.",
+      "stack": ["Python", "IA", "LLM"],
+      "lien": "https://marcfoucher7.github.io"
+    }
+  ],
+  "competences": [
+    {"groupe": "LANGAGES", "items": ["typescript", "javascript", "python", "openjdk", "c", "swift"]},
+    {"groupe": "WEB & 3D", "items": ["react", "threedotjs", "nodedotjs", "html5", "css", "vite", "gsap"]},
+    {"groupe": "DATA & IA", "items": ["scikitlearn", "jupyter", "pandas", "redis", "elasticsearch", "sqlite", "mysql"]},
+    {"groupe": "OUTILS", "items": ["git", "gitlab", "docker", "linux", "unity", "blender", "arduino"]}
+  ]
+}
