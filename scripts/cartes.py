@@ -367,7 +367,8 @@ def main() -> None:
     fichier_c = DONNEES / "contributions.json"
     contrib = json.loads(fichier_c.read_text(encoding="utf-8")) if fichier_c.exists() else {}
     serie, record = series(contrib)
-    vals = {"serie": serie, "record": record, "total": f'{contrib.get("total", 0):,}'.replace(",", " ")}
+    vals = {"serie": serie, "record": record, "s_serie": "s" if serie > 1 else "",
+            "s_record": "s" if record > 1 else "", "total": f'{contrib.get("total", 0):,}'.replace(",", " ")}
 
     CARTES.mkdir(exist_ok=True)
     v, alts = {}, {}

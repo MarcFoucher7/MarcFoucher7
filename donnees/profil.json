@@ -10,7 +10,7 @@
     {
       "etiquette": "SÉRIE EN COURS",
       "valeur": "{serie}",
-      "texte": ["jours de code d'affilée,", "record : {record} jours"],
+      "texte": ["jour{s_serie} de code d'affilée,", "record : {record} jour{s_record}"],
       "lien": "https://github.com/MarcFoucher7"
     },
     {
